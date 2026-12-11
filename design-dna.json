@@ -3,7 +3,7 @@
  "business": "Bakes Way",
  "colour": "Paper white #FBFDFC base, ink #15211D, deep teal #0E5A52 accent, mint #E4EFEA and blush #F7E9E6 feature bands, sand #EFE7D8. No orange UI accents.",
  "date": "2026-12-11",
- "deploy_permalink": "",
+ "deploy_permalink": "https://6b1bb4fe2a633bc2f887d0d7--bakes-way-talagang-mockup.netlify.app",
  "fonts": "Questrial 400 (display) + Varta variable 300–700 (body) — both verified 0 hits in design-log.json (full-text grep 2026-12-11 across all 111 entries: 'Questrial' 0, 'Varta' 0). Self-hosted latin woff2 in fonts/ (Google Fonts OFL): Questrial-400.woff2, Varta-Variable.woff2. The Google Fonts CDN does not load in this VM's headless Chromium, so the faces are self-hosted to make the design verifiable.",
  "github_repo": "https://github.com/afnankhadim5750/bakes-way-talagang-mockup",
  "hero": "Split 50/50: oversized Questrial headline ('Instant Food For Instant Hunger!') + facts strip on white, left; bakery-counter photo (donuts and cake trays) right with a white caption card — NOT full-screen photo, NOT mosaic, NOT type-only.",
