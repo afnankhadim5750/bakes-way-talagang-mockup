@@ -1,0 +1,91 @@
+{
+ "business": "Bakes Way",
+ "city": "Talagang, Chakwal, Punjab, Pakistan",
+ "flags": [
+  "'Zaiqa By Bakes Way' is a separate restaurant listing on the same road (phone +92 313 3336395) — its content was NOT used on this site.",
+  "No own domain found: the website link on the Google listing and Facebook page is the Facebook page itself. Verified via the Google Maps listing and findglocal."
+ ],
+ "hours": {
+  "conflict": {
+   "facebook_meta_ai_place_data": "7:30 AM–12:00 AM daily; Friday 7:30 AM–1:00 PM / 2:00 PM–12:00 AM",
+   "findglocal": "7:00 AM–11:00 PM daily; Friday 7:00 AM–1:00 PM / 2:00 PM–11:00 PM",
+   "resolution": "Used the Google listing value (Open 24 hours) as instructed; the site carries a 'call ahead to confirm' note and the hours card + FAQ record the conflicting 7:00 AM–11:00 PM figure from findglocal."
+  },
+  "source_used": "Google Maps listing (cid 10158784734925072285) — the listing itself states 'Open 24 hours'",
+  "used_on_site": "Open 24 hours, Monday–Sunday"
+ },
+ "images": {
+  "note": "Six candidates rejected after viewing: 38959004 (another bakery's 'KUMBASAR' signage), 22809600 + 22809599 (branded 'SCOOP A CONE' cups), 34711204 (branded 'toppéala!' cups), 41417454 (printed placemats with another brand), 11299738 (branded fries box). All final images verified 0 hits in design-log.json by full-text grep; each used exactly once on the page.",
+  "source": "Pexels (free licence) — every photo viewed for actual subject vs trade before use"
+ },
+ "offerings_verified": [
+  "Birthday cakes",
+  "Donuts",
+  "Cookies",
+  "Shakes",
+  "Falooda",
+  "Ice cream (incl. kulfi and ice-cream falooda, waffle-cone ice cream)",
+  "Freshly baked milky bread",
+  "Zinger burger"
+ ],
+ "review_themes": [
+  "Birthday cakes and donuts — the celebration counter, cakes made to order",
+  "Creamy ice creams and shakes — the cold side of the shop",
+  "Kulfi and ice-cream falooda — the desi-dessert draw",
+  "Soft milky bread — for breakfast and evening tea",
+  "Zinger burger — the fast-food side of the shop"
+ ],
+ "slug": "bakes-way-talagang-mockup",
+ "sources": [
+  {
+   "field": "rating + review count",
+   "source": "trek.pk Talagang guide (Google Business Profile data)",
+   "url": "https://trek.pk/places/talagang"
+  },
+  {
+   "field": "address, phone, hours (findglocal)",
+   "source": "findglocal listing",
+   "url": "https://www.findglocal.com/PK/Talagang/104507821178556/Bakes-Way"
+  },
+  {
+   "field": "hours (Google listing)",
+   "source": "Google Maps listing",
+   "url": "https://www.google.com/maps/?cid=10158784734925072285"
+  },
+  {
+   "field": "tagline, categories, phone, address, hours (Facebook)",
+   "source": "Facebook / meta.ai place data",
+   "url": "https://www.facebook.com/TheBakesWay/"
+  },
+  {
+   "field": "offerings (birthday cake, falooda, donuts, cookies, shake)",
+   "source": "Facebook place data — Selection of Offerings",
+   "url": "https://www.facebook.com/TheBakesWay/"
+  },
+  {
+   "field": "geo coordinates",
+   "source": "Facebook place data",
+   "url": "https://www.facebook.com/TheBakesWay/"
+  }
+ ],
+ "tagline": "Instant Food For Instant Hunger!",
+ "trade": "Bakery / fast food / ice cream",
+ "verified_facts": {
+  "address": "Opposite Mega Save Mart, Mianwali–Talagang Rd, Talagang 48100, Chakwal, Punjab, Pakistan",
+  "categories": [
+   "Bakery",
+   "Fast Food Restaurant",
+   "Ice Cream Shop"
+  ],
+  "facebook": "https://www.facebook.com/TheBakesWay/",
+  "geo": {
+   "latitude": 32.924298,
+   "longitude": 72.40217
+  },
+  "name": "Bakes Way",
+  "phone": "+92 333 3336395",
+  "rating": "4.3 stars",
+  "review_count": 725,
+  "website_link_target": "Facebook page (no own domain found — the Google listing's Website link points to the Facebook page)"
+ }
+}
